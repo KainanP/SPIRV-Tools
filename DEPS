@@ -78,7 +78,7 @@ vars = {
   'protobuf_revision': '35cd01f9fe9afbeea38cc7b979a3b6bfcde82c03',
   're2_revision': '2da0056814cf180480a19f5cf811e7e1c054bf6d',
   'spirv_headers_revision': 'f6f78c717057ac7f5f3ea021f3f962aaf9d4da7e',
-  'mimalloc_revision': '1d8fd85aa3abe719cd9c42c855f1fc27dbccf84d',
+  'mimalloc_revision': 'a959ed113802407dfc01bc6a53a5a60fc6ec6f54',
 
   # SPIRV-Tools standalone GN-only dependencies
   'chromium_testing_version': '555e7546214837372345fef14e25eed42ff2ea07',
